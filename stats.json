@@ -1,7 +1,7 @@
 {
   "success": false,
   "source": "fallback",
-  "updatedAt": "2026-12-08T11:26:40.970Z",
+  "updatedAt": "2026-12-08T22:43:43.664Z",
   "error": "Could not find stats in page HTML",
   "raised": 279,
   "goal": 15000,
